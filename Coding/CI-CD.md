@@ -1,0 +1,1 @@
+CD - continuous delivery/deployment

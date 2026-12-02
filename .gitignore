@@ -1,0 +1,20 @@
+text
+# Ignore volatile Obsidian UI and device-specific layouts
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace
+
+# Ignore local sync/backup cache data
+.obsidian-git-data
+.obsidian*
+
+# Ignore system junk files
+.trash/
+.DS_Store
+Thumbs.db
++
+Calendar
+Efforts
+X
+Home.md
+Atlas
