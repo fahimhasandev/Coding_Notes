@@ -25,12 +25,19 @@ I like [your favorite hook from the previous step]. Using that, draft an opening
 
 ## Module 3: Learn how AI Works
 
-Artificial Intelligence:
+**Artificial Intelligence:**
 - is the broad field focused on creating tools that can complete tasks usually associated with human intelligence.
 
-Inference:
+**Inference:**
+- After training with data, AI can identify apple from fruits basket that was not in that training set
+
+#### Approaches to machine Learning:
+
+**Supervised Learning:**
 - 
 
+**Unsupervised Learning:**
 
 
 What is artificial Intelligence(AI)?
+What is inference?
