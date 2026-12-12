@@ -22,3 +22,15 @@ I like [your favorite option from step 1, e.g. the value of AI at work]. Now I n
 I like [your favorite hook from the previous step]. Using that, draft an opening paragraph for my presentation. Generate [number] options that range in tone from [one tone, e.g. casual] to [another tone, e.g. professional].
 
 ```
+
+## Module 3: Learn how AI Works
+
+Artificial Intelligence:
+- is the broad field focused on creating tools that can complete tasks usually associated with human intelligence.
+
+Inference:
+- 
+
+
+
+What is artificial Intelligence(AI)?
