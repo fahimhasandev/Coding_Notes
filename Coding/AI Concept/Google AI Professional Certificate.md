@@ -39,7 +39,10 @@ I like [your favorite hook from the previous step]. Using that, draft an opening
 
 **Unsupervised Learning:**
 - Large data set is not trained by human
-- Is  used to identify the 
+- Is  used to identify the patters and structures in data
+
+Reinforcement Learning:
+- Train AI through a trial-and-error process
 
 
 
