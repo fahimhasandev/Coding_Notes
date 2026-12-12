@@ -41,8 +41,11 @@ I like [your favorite hook from the previous step]. Using that, draft an opening
 - Large data set is not trained by human
 - Is  used to identify the patters and structures in data
 
-Reinforcement Learning:
+**Reinforcement Learning:**
 - Train AI through a trial-and-error process
+-  is used to continuously refine how AI approaches a specific task or goal
+
+
 
 
 
