@@ -34,9 +34,14 @@ I like [your favorite hook from the previous step]. Using that, draft an opening
 #### Approaches to machine Learning:
 
 **Supervised Learning:**
-- 
+- Train AI with large data sets that is labeled by human.
+- This technique is used when we are aware of the output
 
 **Unsupervised Learning:**
+- Large data set is not trained by human
+- Is  used to identify the 
+
+
 
 
 What is artificial Intelligence(AI)?
