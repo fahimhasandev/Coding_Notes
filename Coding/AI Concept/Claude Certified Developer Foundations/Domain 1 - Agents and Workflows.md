@@ -6,10 +6,25 @@ url: https://gale.udemy.com/course/claude-certified-developer-foundations-ccdv-f
 ---
 ![[Domain_1_Agents_and_Workflows.pdf]]
 
-## Domain 1 : Agent and Workflows
 
-#### Section - 2
+## Section - 2
 
 #### Workflow or Agent?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
