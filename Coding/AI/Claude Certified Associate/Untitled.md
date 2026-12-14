@@ -10,4 +10,6 @@
 - confident answer is wrong/sound right answer--wrong
 - knowledge cutoff - it does not any recent knowledge/recent events
 - context - messages, files
-  
+
+How Claude works in Plain Language?
+- Claude predicts text:
