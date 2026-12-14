@@ -8,4 +8,5 @@ Context window:
 
 Claude has three limits:
 - confident answer is wrong/sound right answer--wrong
-- knowledge cutoff - it does not any recent knowledge/events
+- knowledge cutoff - it does not any recent knowledge/recent events
+- context - 
