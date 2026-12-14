@@ -4,4 +4,8 @@
 - single character
 
 Context window:
-- 
+- token limit is context window
+
+Claude has three limits:
+- confident answer is wrong/sound right answer--wrong
+- knowledge cutoff
