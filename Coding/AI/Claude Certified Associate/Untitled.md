@@ -3,10 +3,11 @@
 - part of word
 - single character
 
-Context window:
+**Context window:**
 - token limit is context window
 
-Claude has three limits:
+**Claude has three limits:**
 - confident answer is wrong/sound right answer--wrong
 - knowledge cutoff - it does not any recent knowledge/recent events
-- context - 
+- context - messages, files
+  
