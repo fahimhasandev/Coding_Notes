@@ -9,7 +9,7 @@ URL: https://gale.udemy.com/course/llm-engineering-master-ai-and-large-language-
 
 
 Inference:
-- running a modal (fancy way to saying)
+- running a modal (fancy way to saying). Got new input and you want to get new output
 
 
 
