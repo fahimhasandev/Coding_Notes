@@ -8,7 +8,8 @@ URL: https://gale.udemy.com/course/llm-engineering-master-ai-and-large-language-
  - Paid modal(OpenAI, Claude, Gemini, Grok)
 
 
-
+Inference:
+- running a modal (fancy way to saying)
 
 
 
