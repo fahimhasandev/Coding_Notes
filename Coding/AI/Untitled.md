@@ -1,6 +1,5 @@
 Best AI engineering roadmap to crack interviews for free👇🏻  
   
-(bookmark it)  
   
 Here is what you need to learn:  
   
