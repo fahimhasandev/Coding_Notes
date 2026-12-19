@@ -17,3 +17,5 @@ URL: https://master.dev/courses/prompt-engineering/what-is-prompt-engineering/
 
 What limitation do LLM's have regarding their training data, and how does this affect their reliability?
 - LLM's are trained on data collected up to a certain cutoff data.
+- many LLM's now have multi-modality features like internet searching that allow them to find then information after knowledge cutoff date.
+
