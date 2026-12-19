@@ -31,5 +31,9 @@ For what types of tasks should you use a lower temperature setting in an LLM, an
 - Lower temperature settings are better for factual tasks, code generation, and data extraction. This is particularly important for applications in healthcare or banking where you want the LLM to behave very specifically and avoid making assumptions or guessing low-percentage tokens.
 
 Token Limits & Context Windows:
-- Token are roughtly .75 words, but not always
-- 
+- Token are roughly .75 words, but not always
+-  Cumulative tokens = input + output history
+-  Context window - maximus token the model can 'remember'
+- When you hit limits, oldest context drops off silently
+
+
