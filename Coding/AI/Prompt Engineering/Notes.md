@@ -37,3 +37,33 @@ Token Limits & Context Windows:
 - When you hit limits, oldest context drops off silently
 
 
+## System Message:
+- The invisible "personality" behind every AI interaction
+- set by the provider (OpenAI, Anthropic, GitHub, Custor etc)
+- Takes up part of you context window
+- Why the same modal acts differently in different tools
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
