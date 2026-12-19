@@ -52,8 +52,8 @@ How do Large Language Models maintain conversation history if they technically h
 - LLMs maintain conversation history through their context window by sending cumulative tokens (input and output history) with every chat message. For example, when asking a follow-up question, all previous messages and responses are sent along with the new message in the background, even though users don't see this happening.
 
 
-
-
+What happens when an LLM reaches its context window token limit during a conversation?
+When the token limit is reached, the oldest context drops off silently without notification. This means the earliest parts of the conversation will be forgotten first, which can cause the model to lose important initial instructions or context that was provided at the beginning of the conversation.
 
 
 
