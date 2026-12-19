@@ -27,3 +27,6 @@ What is the fundamental mechanism by which Large Language Models (LLMs) generate
 What happens when the temperature parameter is set to 0 in a Large Language Model?
 - When temperature is set to 0, the LLM becomes essentially deterministic and will always pick the next most likely token. It provides the most predictable and consistent output.
 
+For what types of tasks should you use a lower temperature setting in an LLM, and why?
+- Lower temperature settings are better for factual tasks, code generation, and data extraction. This is particularly important for applications in healthcare or banking where you want the LLM to behave very specifically and avoid making assumptions or guessing low-percentage tokens.
+
