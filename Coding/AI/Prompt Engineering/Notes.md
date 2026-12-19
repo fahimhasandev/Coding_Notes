@@ -44,8 +44,8 @@ Token Limits & Context Windows:
 - Why the same modal acts differently in different tools
 
 
-
-
+What is the approximate relationship between tokens and words in Large Language Models?
+- Tokens are roughly 0.75 words, but not always. This ratio doesn't hold true for code or punctuation. Tokens are to LLMs what words are to humans - they are how LLMs understand and process language. Words are broken down into token IDs that the LLM ingests to understand input.
 
 
 
