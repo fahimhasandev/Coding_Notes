@@ -19,3 +19,6 @@ What limitation do LLM's have regarding their training data, and how does this a
 - LLM's are trained on data collected up to a certain cutoff data.
 - many LLM's now have multi-modality features like internet searching that allow them to find then information after knowledge cutoff date.
 
+What is the fundamental mechanism by which Large Language Models (LLMs) generate text?
+- LLMs are pattern predictors that generate one token at a time. They predict the next most likely token based on the input provided, with no planning ahead. This means LLMs only "think" while they are typing, generating each token sequentially.
+
