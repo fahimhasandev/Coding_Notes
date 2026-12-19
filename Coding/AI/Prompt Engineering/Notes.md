@@ -30,3 +30,6 @@ What happens when the temperature parameter is set to 0 in a Large Language Mode
 For what types of tasks should you use a lower temperature setting in an LLM, and why?
 - Lower temperature settings are better for factual tasks, code generation, and data extraction. This is particularly important for applications in healthcare or banking where you want the LLM to behave very specifically and avoid making assumptions or guessing low-percentage tokens.
 
+Token Limits & Context Windows:
+- Token are roughtly .75 words, but not always
+- 
