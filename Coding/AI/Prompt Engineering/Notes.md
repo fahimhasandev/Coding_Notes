@@ -48,8 +48,8 @@ What is the approximate relationship between tokens and words in Large Language 
 - Tokens are roughly 0.75 words, but not always. This ratio doesn't hold true for code or punctuation. Tokens are to LLMs what words are to humans - they are how LLMs understand and process language. Words are broken down into token IDs that the LLM ingests to understand input.
 
 
-
-
+How do Large Language Models maintain conversation history if they technically have no memory?
+- LLMs maintain conversation history through their context window by sending cumulative tokens (input and output history) with every chat message. For example, when asking a follow-up question, all previous messages and responses are sent along with the new message in the background, even though users don't see this happening.
 
 
 
