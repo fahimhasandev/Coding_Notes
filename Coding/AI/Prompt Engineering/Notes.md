@@ -23,4 +23,7 @@ What is the fundamental mechanism by which Large Language Models (LLMs) generate
 - LLMs are pattern predictors that generate one token at a time. They predict the next most likely token based on the input provided, with no planning ahead. This means LLMs only "think" while they are typing, generating each token sequentially.
 
 ## Temperature and Top p 
-- 
+
+What happens when the temperature parameter is set to 0 in a Large Language Model?
+- When temperature is set to 0, the LLM becomes essentially deterministic and will always pick the next most likely token. It provides the most predictable and consistent output.
+
