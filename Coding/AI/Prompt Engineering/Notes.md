@@ -22,3 +22,5 @@ What limitation do LLM's have regarding their training data, and how does this a
 What is the fundamental mechanism by which Large Language Models (LLMs) generate text?
 - LLMs are pattern predictors that generate one token at a time. They predict the next most likely token based on the input provided, with no planning ahead. This means LLMs only "think" while they are typing, generating each token sequentially.
 
+## Temperature and Top p 
+- 
