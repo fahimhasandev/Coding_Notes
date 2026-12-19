@@ -11,3 +11,7 @@ URL: https://master.dev/courses/prompt-engineering/what-is-prompt-engineering/
 - Token by token generation means no "planning ahead"
 - Works like autocomplete
 - LLMs are **non-deterministic**
+
+**Deterministic** meaning they always produce the same output for a given input
+**Non-deterministric** means produce different outputs for the same input.
+
