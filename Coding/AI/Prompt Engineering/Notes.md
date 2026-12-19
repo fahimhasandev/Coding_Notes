@@ -15,3 +15,5 @@ URL: https://master.dev/courses/prompt-engineering/what-is-prompt-engineering/
 **Deterministic** meaning they always produce the same output for a given input
 **Non-deterministric** means produce different outputs for the same input.
 
+What limitation do LLM's have regarding their training data, and how does this affect their reliability?
+- LLM's are trained on data collected up to a certain cutoff data.
